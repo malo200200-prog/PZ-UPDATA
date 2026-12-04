@@ -1,0 +1,18 @@
+{
+  "server": {
+    "version": "1.1.0",
+    "minRequiredVersion": "1.0.0",
+    "packageUrl": "https://malo200200-prog.github.io/PZ-UPDATA/releases/PlayZ.Server-1.1.0.zip",
+    "sha256": "",
+    "notes": "الإصدار الأول على GitHub Pages",
+    "isPublished": false
+  },
+  "client": {
+    "version": "1.1.1",
+    "minRequiredVersion": "1.0.0",
+    "packageUrl": "https://malo200200-prog.github.io/PZ-UPDATA/releases/PlayZ.Client-1.1.1.zip",
+    "sha256": "",
+    "notes": "الإصدار الأول على GitHub Pages",
+    "isPublished": false
+  }
+}
