@@ -1,18 +1,18 @@
 {
   "server": {
-    "version": "2.0.0",
+    "version": "1.1.2",
     "minRequiredVersion": "1.0.0",
-    "packageUrl": "https://malo200200-prog.github.io/PZ-UPDATA/releases/PlayZ.Server-2.0.0.zip",
+    "packageUrl": "https://malo200200-prog.github.io/PZ-UPDATA/releases/PlayZ.Server-1.1.2.zip",
     "sha256": "",
-    "notes": "تجربة تحديث وهمي - هذا للتجربة فقط",
-    "isPublished": true
+    "notes": "تحديث جديد",
+    "isPublished": false
   },
   "client": {
-    "version": "2.0.0",
+    "version": "1.1.2",
     "minRequiredVersion": "1.0.0",
-    "packageUrl": "https://malo200200-prog.github.io/PZ-UPDATA/releases/PlayZ.Client-2.0.0.zip",
+    "packageUrl": "https://malo200200-prog.github.io/PZ-UPDATA/releases/PlayZ.Client-1.1.2.zip",
     "sha256": "",
-    "notes": "تجربة تحديث وهمي - هذا للتجربة فقط",
-    "isPublished": true
+    "notes": "تحديث جديد",
+    "isPublished": false
   }
 }
