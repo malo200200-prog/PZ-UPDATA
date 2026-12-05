@@ -3,16 +3,16 @@
     "version": "1.1.2",
     "minRequiredVersion": "1.0.0",
     "packageUrl": "https://malo200200-prog.github.io/PZ-UPDATA/releases/PlayZ.Server-1.1.2.zip",
-    "sha256": "",
-    "notes": "تحديث جديد",
-    "isPublished": false
+    "sha256": "edf2a68d326f27bcec0bf335402b54cd15819e983d07167165ce1c8057500da8",
+    "notes": "تحديث جديد - إصلاحات وتحسينات",
+    "isPublished": true
   },
   "client": {
     "version": "1.1.2",
     "minRequiredVersion": "1.0.0",
     "packageUrl": "https://malo200200-prog.github.io/PZ-UPDATA/releases/PlayZ.Client-1.1.2.zip",
-    "sha256": "",
-    "notes": "تحديث جديد",
-    "isPublished": false
+    "sha256": "f42d3a5c879734f2eb337979fae3675e7d0078df6e33102bf18983e9a474e624",
+    "notes": "تحديث جديد - إصلاحات وتحسينات",
+    "isPublished": true
   }
 }
